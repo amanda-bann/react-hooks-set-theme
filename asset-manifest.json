@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/react-hooks-set-theme/static/css/main.bc9f5336.css",
+    "main.js": "/react-hooks-set-theme/static/js/main.557cc894.js",
+    "index.html": "/react-hooks-set-theme/index.html",
+    "main.bc9f5336.css.map": "/react-hooks-set-theme/static/css/main.bc9f5336.css.map",
+    "main.557cc894.js.map": "/react-hooks-set-theme/static/js/main.557cc894.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.bc9f5336.css",
+    "static/js/main.557cc894.js"
+  ]
+}
