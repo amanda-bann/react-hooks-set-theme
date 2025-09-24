@@ -2,8 +2,13 @@ import "./styles.css";
 import { useState, useEffect } from "react";
 
 const App = () => {
-  const [theme, setTheme] = useState("light");
+  const [theme, setTheme] = useState(
+    JSON.parse(window.localStorage.getItem("theme")) || "light"
+  );
 
+  useEffect(() => {
+    window.localStorage.setItem("theme", JSON.stringify(theme));
+  }, [theme]);
 
   return (
     <div className={`App ${theme}`}>
